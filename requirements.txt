@@ -3,3 +3,4 @@ langchain-groq
 langchain-google-genai
 langgraph
 python-dotenv
+langchain-community
