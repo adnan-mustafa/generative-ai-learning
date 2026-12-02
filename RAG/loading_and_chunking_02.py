@@ -23,9 +23,11 @@ for name,text in notes.items():
 
 one=TextLoader("text_files/python_intro.txt").load()
 print(len(one),one[0].metadata)
+print(one)
 
 many=DirectoryLoader(
     "text_files",glob="**/*.txt",loader_cls=TextLoader,loader_kwargs={"encoding":"utf-8"}
 ).load()
 
 print(len(many),sorted(d.metadata["source"] for d in many))
+print(many)
